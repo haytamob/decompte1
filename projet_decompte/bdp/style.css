@@ -1,0 +1,107 @@
+
+
+.content {
+  position: relative;
+  z-index: 1;
+  padding: 0 20px;
+  width: 100%;
+  max-width: none;
+  margin: 0 auto;
+  text-align: left;
+  box-sizing: border-box;
+  overflow: hidden; /* nécessaire pour cacher le flou débordant */
+}
+
+.content::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-image: url('../img/img3.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  filter: blur(3px);
+  z-index: -1; /* placer derrière le contenu */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f4f4;
+
+}
+h1, h2, h5 {
+  color: white;
+}
+.chart-container {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  background: rgba(151, 148, 148, 0.5);
+  backdrop-filter: blur(1px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
+.card-consultation {
+  background: rgba(255, 255, 255, 0.2);       /* fond blanc translucide */
+  backdrop-filter: blur(6px);                /* effet flou */
+  -webkit-backdrop-filter: blur(6px);        /* compatibilité Safari */
+  border-radius: 10px;
+  transition: all 0.3s;
+  color: white;                              /* texte blanc par défaut */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Optionnel : animation au survol */
+.card-consultation:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3);
+}
+
+/* Couleur du texte dans les titres et paragraphes */
+.card-consultation h5,
+.card-consultation p,
+.card-consultation strong {
+  color: rgb(0, 0, 0);
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5); /* améliore lisibilité */
+}
+
+/* Badges de statut */
+.status-badge {
+  display: inline-block;
+  padding: 0.25em 0.6em;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border-radius: 0.375rem;
+  text-align: center;
+  min-width: 100px;
+}
+
+.status-open {
+  background-color: #b3e0ff;
+  color: #004080;
+}
+
+.status-pending {
+  background-color: #3fd8bf;
+  color: #1d5745;
+}
+
+.status-terminated {
+  background-color: #b39ddd;
+  color: #56096d;
+}
+

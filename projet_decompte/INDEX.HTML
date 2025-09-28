@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="L’Office Régional de Mise en Valeur Agricole de Ouarzazate - ORMVAO. Services agricoles, irrigation, accompagnement, projets.">
+  <meta name="keywords" content="ORMVAO, Agriculture, Ouarzazate, irrigation, développement, Maroc">
+  <title>ORMVAO Ouarzazate</title>
+
+  <!-- Bootstrap & Assets -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@4.0/dist/fancybox.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <link rel="stylesheet" href="STYLE.CSS">
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target=".navbar" data-bs-offset="80" tabindex="0">
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg fixed-top navbar-white">
+  <div class="container">
+    <a class="navbar-brand" href="#">
+      <img src="img/logo_ormvao-removebg-preview.png" alt="ORMVAO Ouarzazate Logo" height="20">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav align-items-center">
+        <li class="nav-item">
+          <a class="nav-link" href="#home">Accueil</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#services">Services</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#contact">Espaces</a>
+        </li>
+        <li class="nav-item ms-3">
+          <a href="bdp/connexion.php" class="btn btn-connexion">Connexion</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- === HERO SECTION === -->
+<section class="hero-section" id="home">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h1 class="text-uppercase fw-bold display-1">Bienvenue à l'ORMVA</h1>
+    <h5 class="mt-3 mb-4">L’Office Régional de Mise en Valeur Agricole de Ouarzazate</h5>
+  </div>
+</section>
+
+<!-- === SERVICES SECTION === -->
+<section class="py-5 text-center" id="services">
+  <div class="container">
+    <h2 class="fw-bold display-5 mb-4">Nos Services</h2>
+    <p class="text-muted mb-5">L’ORMVA de Ouarzazate œuvre pour le développement agricole durable à travers des services diversifiés.</p>
+
+    <div class="row g-4">
+      <!-- Service Cards -->
+      <div class="col-md-4 col-sm-6">
+        <div class="service p-4 bg-white rounded shadow-sm">
+          <div class="iconbox mb-3 mx-auto text-success">
+            <i class="bi bi-droplet-half" style="font-size: 2rem;"></i>
+          </div>
+          <h5 class="fw-bold">Gestion de l'Irrigation</h5>
+          <p>Modernisation des systèmes d'irrigation pour une gestion durable de l'eau agricole.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6">
+        <div class="service p-4 bg-white rounded shadow-sm">
+          <div class="iconbox mb-3 mx-auto text-primary">
+            <i class="bi bi-hammer" style="font-size: 2rem;"></i>
+          </div>
+          <h5 class="fw-bold">Aménagement Agricole</h5>
+          <p>Travaux de remembrement, drainage et amélioration des périmètres irrigués.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6">
+        <div class="service p-4 bg-white rounded shadow-sm">
+          <div class="iconbox mb-3 mx-auto text-danger">
+            <i class="bi bi-person-video" style="font-size: 2rem;"></i>
+          </div>
+          <h5 class="fw-bold">Encadrement des Agriculteurs</h5>
+          <p>Formations, sensibilisation et accompagnement technique sur les bonnes pratiques agricoles.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6">
+        <div class="service p-4 bg-white rounded shadow-sm">
+          <div class="iconbox mb-3 mx-auto text-warning">
+            <i class="bi bi-truck" style="font-size: 2rem;"></i>
+          </div>
+          <h5 class="fw-bold">Distribution de Matériel</h5>
+          <p>Fourniture de plants, équipements agricoles et accès aux subventions étatiques.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6">
+        <div class="service p-4 bg-white rounded shadow-sm">
+          <div class="iconbox mb-3 mx-auto text-info">
+            <i class="bi bi-building" style="font-size: 2rem;"></i>
+          </div>
+          <h5 class="fw-bold">Gestion Foncière</h5>
+          <p>Valorisation du patrimoine foncier agricole public et accompagnement des projets territoriaux.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6">
+        <div class="service p-4 bg-white rounded shadow-sm">
+          <div class="iconbox mb-3 mx-auto text-secondary">
+            <i class="bi bi-clipboard-check" style="font-size: 2rem;"></i>
+          </div>
+          <h5 class="fw-bold">Suivi des Programmes Nationaux</h5>
+          <p>Mise en œuvre des stratégies agricoles nationales (PMV, Génération Green...)</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+ <!--ESPACE-->
+ <div class="container text-center" id="espace">
+  <h2 class="fw-bold display-5 mb-3">Nos Espaces</h2>
+  <p class="text-muted mb-5">L’ORMVA de Ouarzazate met à disposition plusieurs espaces spécialisés tels que les services d’irrigation</p>
+</div>
+<div class="carousel-container">
+  <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+          <div class="carousel-item active" data-bs-interval="10000">
+              <img src="img/img2.jpeg" class=" d-block w-100"  alt="Image 1">
+              
+          </div>
+          <div class="carousel-item" data-bs-interval="2000">
+              <img src="img/img6.jpg" class="d-block w-100" alt="Image 2">
+              
+          </div>
+          <div class="carousel-item">
+              <img src="img/img3.jpeg" class="d-block w-100" alt="Image 3">
+              
+          </div>
+          <div class="carousel-item">
+            <img src="img/img4.jpeg" class="d-block w-100" alt="Image 3">
+            
+        </div>
+        <div class="carousel-item">
+          <img src="img/img5.jpeg" class="d-block w-100" alt="Image 3">
+          
+      </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+      </button>
+  </div>
+</div>
+
+
+
+<!-- === FOOTER === -->
+<footer class="bg-dark text-white pt-5" id="contact">
+  <div class="footer-top pb-4">
+    <div class="container">
+      <div class="row gy-5">
+        <div class="col-lg-3 col-sm-6">
+          <h5 class="text-white">RÉSEAUX SOCIAUX</h5>
+          <div class="line bg-success mb-3" style="width: 50px; height: 3px;"></div>
+          <p>Suivez-nous pour rester informé des activités agricoles et des appels d'offres dans la région de Ouarzazate.</p>
+          <div class="social-icons d-flex gap-3">
+            <a href="#"><i class="ri-facebook-fill text-white fs-4"></i></a>
+            <a href="#"><i class="ri-instagram-fill text-white fs-4"></i></a>
+            <a href="#"><i class="ri-linkedin-fill text-white fs-4"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-sm-6">
+          <h5 class="text-white">SERVICES</h5>
+          <div class="line bg-success mb-3" style="width: 50px; height: 3px;"></div>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-white text-decoration-none">Gestion de l'irrigation</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Appui aux agriculteurs</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Suivi des projets agricoles</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Mise en valeur des terres</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-sm-6">
+          <h5 class="text-white">À PROPOS</h5>
+          <div class="line bg-success mb-3" style="width: 50px; height: 3px;"></div>
+          <ul class="list-unstyled">
+            <li><a href="#" class="text-white text-decoration-none">Historique</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Missions</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Projets</a></li>
+            <li><a href="#" class="text-white text-decoration-none">Partenaires</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-sm-6">
+          <h5 class="text-white">CONTACT</h5>
+          <div class="line bg-success mb-3" style="width: 50px; height: 3px;"></div>
+          <ul class="list-unstyled">
+            <li><a href="https://maps.app.goo.gl/utfyQqciygt8TXPU9">📍 Route de Skoura, Ouarzazate</a></li>
+            <li>📞 +212 5 24 88 77 66</li>
+            <li>📧 ormva.ozt@agriculture.gov.ma</li>
+            <li>🌐 www.ormvaozt.ma</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- === JS SCRIPTS === -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@4.0/dist/fancybox.umd.js"></script>
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script src="./assets/js/main.js"></script>
+<script>
+  AOS.init();
+</script>
+</body>
+</html>

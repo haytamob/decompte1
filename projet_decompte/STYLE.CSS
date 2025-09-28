@@ -1,0 +1,317 @@
+/* FONTS */
+/* @import url(../css/clash-display.css); */
+
+/* VARIABLES */
+:root {
+  --c-dark: #212529;
+  --c-brand: rgb(19, 131, 23);
+  --c-brand-light: #157f20;
+  --c-body: #727272;
+  --font-base: "ClashDisplay", sans-serif;
+  --box-shadow: 0px 15px 25px rgba(0, 0, 0, 0.08);
+  --transition: all 0.4s ease;
+}
+
+/* RESET & HELPERS */
+body {
+  font-family: var(--font-base);
+  line-height: 1.7;
+  color: var(--c-body);
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  font-weight: 600;
+  color: var(--c-dark);
+}
+
+a {
+  text-decoration: none;
+  color: var(--c-brand);
+  transition: var(--transition);
+}
+
+a:hover {
+  color: var(--c-brand-light);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.section-padding {
+  padding-top: 140px;
+  padding-bottom: 140px;
+}
+
+.theme-shadow {
+  box-shadow: var(--box-shadow);
+}
+
+/* === NAVBAR === */
+.navbar-white {
+  background-color: #ffffff;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.navbar-white .navbar-brand {
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: var(--c-brand);
+}
+
+.navbar-white .nav-link {
+  position: relative;
+  color: #000000;
+  font-weight: 500;
+  margin-left: 1.5rem;
+  padding: 0.5rem 0;
+  transition: var(--transition);
+}
+
+.navbar-white .nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  width: 0;
+  background-color: var(--c-brand);
+  transition: width 0.4s ease;
+  
+}
+
+.navbar-white .nav-link:hover
+{
+  background-color: rgb(225, 231, 172);
+}
+.navbar-white .nav-link.active {
+  color: var(--c-brand);
+}
+
+.navbar-white .nav-link:hover::after,
+.navbar-white .nav-link.active::after {
+  width: 100%;
+}
+
+/* === BUTTON === */
+.btn-connexion {
+  background-color: var(--c-brand);
+  color: #ffffff;
+  font-weight: 600;
+  padding: 8px 20px;
+  border: none;
+  border-radius: 6px;
+  transition: var(--transition);
+}
+
+.btn-connexion:hover {
+  background-color: var(--c-brand-light);
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(19, 131, 23, 0.4);
+}
+
+/* === HERO SECTION === */
+/* Couleur spécifique pour les titres */
+.hero-content h1,
+.hero-content h5 {
+  color: white !important; /* Force la couleur blanche */
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5); /* Améliore la lisibilité */
+}
+
+.hero-section {
+  position: relative;
+  background-image: url('./img/img1.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 125px;
+    
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+   background-color: rgba(19, 131, 23, 0.3);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+/* === SERVICES === */
+.service {
+  position: relative;
+  overflow: hidden;
+  z-index: 2;
+  transition: var(--transition);
+  text-align: center;
+}
+
+.service::after {
+  content: "";
+  width: 40px;
+  height: 40px;
+  background: #d3f9d8;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  transition: var(--transition);
+  z-index: -1;
+}
+
+.service:hover::after {
+  width: 100%;
+  height: 100%;
+  background: var(--c-brand);
+  z-index: -1;
+}
+
+.service:hover h5,
+.service:hover p {
+  color: #fff;
+}
+
+.service:hover .iconbox {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+.iconbox {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  transition: var(--transition);
+}
+
+/*==ESPACE== */
+.section-title {
+  text-align: center;
+  padding: 40px 20px 20px;
+}
+
+.carousel-container {
+  padding: 20px;
+  max-width: 1000px;
+  margin: 0 auto 50px;
+  background-color: #f8f9fa;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.carousel-inner {
+  max-height: 500px;
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.carousel-item {
+  height: 500px;
+}
+
+.carousel-item img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgb(19, 131, 23);
+  padding: 20px;
+  border-radius: 50%;
+}
+
+/* Effet de survol pour le carrousel */
+.carousel-image-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 24px;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.carousel-item:hover .carousel-image-overlay {
+  opacity: 1;
+}
+/* === FOOTER === */
+footer.bg-dark {
+  background: url('./img/img1.jpeg') center center / cover no-repeat;
+  position: relative;
+  color: white;
+}
+
+.footer-top {
+  padding-bottom: 40px;
+  border-bottom: 1px solid var(--c-brand);
+}
+
+.footer-bottom {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+footer li,
+footer p,
+footer a {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+footer .line {
+  width: 40px;
+  height: 4px;
+  background-color: var(--c-brand);
+  margin-top: 12px;
+  margin-bottom: 24px;
+}
+
+.social-icons a {
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 100px;
+  transition: var(--transition);
+}
+
+.social-icons a:hover {
+  background-color: var(--c-brand);
+  color: white;
+}

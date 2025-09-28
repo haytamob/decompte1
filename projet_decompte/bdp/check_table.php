@@ -1,0 +1,1 @@
+<?php try {  = new PDO('mysql:host=localhost;dbname=projet_decompte', 'root', '');  = ->query('DESCRIBE bordereaux'); echo 'Structure de la table bordereaux:' . PHP_EOL; while( = ->fetch()) { echo ['Field'] . ' - ' . ['Type'] . PHP_EOL; } } catch(Exception ) { echo 'Error: ' . ->getMessage(); } ?>
